@@ -50,3 +50,4 @@ Puzzle inputs are not included in this repository. The creator of Advent of Code
 | 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ |
 | 5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ |
 | 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ |
+| 7 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ |
