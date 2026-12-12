@@ -54,4 +54,5 @@ Puzzle inputs are not included in this repository. The creator of Advent of Code
 | 8 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ |
 | 9 | [Day 9](https://adventofcode.com/2026/day/9) | ⭐ | ⭐ |
 | 10 | [Day 10](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ |
-| 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | ⭐ |  |
+| 11 | [Day 11](https://adventofcode.com/2026/day/11) | ⭐ | ⭐ |
+| 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | ⭐ | ⭐ |
